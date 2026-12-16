@@ -1,0 +1,1 @@
+Alle Dateien zusammen auf einen HTTPS-Webserver hochladen. index.html in Safari öffnen, Teilen > Zum Home-Bildschirm > Hinzufügen. Nach dem ersten vollständigen Online-Laden ist Offline-Nutzung vorgesehen. Nicht auf iOS getestet. Spielstände aus einer lokalen HTML-Datei werden nicht automatisch übertragen.
